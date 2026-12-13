@@ -1,0 +1,13 @@
+# Build output
+*.exe
+*.o
+*.out
+a.out
+
+# Text files written by the Files/ programs
+spl-*.txt
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
